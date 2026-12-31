@@ -1,16 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "mesharideb",
-  "from": "2025-12-31",
-  "to": "2026-12-30",
-  "fetchedAt": "2026-12-30T10:51:49.695Z",
-  "totalContributions": 1938,
+  "from": "2026-01-01",
+  "to": "2026-12-31",
+  "fetchedAt": "2026-12-31T11:07:58.021Z",
+  "totalContributions": 1950,
   "days": [
-    {
-      "date": "2025-12-31",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-01-01",
       "count": 0,
@@ -1829,6 +1824,11 @@
     {
       "date": "2026-12-30",
       "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-31",
+      "count": 12,
       "level": 1
     }
   ]
